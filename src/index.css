@@ -1,0 +1,9 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html{scroll-behavior:smooth} body{@apply bg-white font-corpo text-tinta antialiased} section[id]{scroll-margin-top:5rem}
+:focus-visible{outline:3px solid #1E1E1E;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@layer components{
+ .btn{@apply inline-flex items-center justify-center rounded-full bg-tinta px-6 py-3 font-bold text-white transition hover:opacity-85}
+ .btn-sol{@apply btn bg-sol text-tinta}
+ .campo{@apply mt-1 w-full rounded-xl border-2 border-tinta/20 bg-white px-3 py-2}
+}

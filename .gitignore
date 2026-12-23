@@ -1,0 +1,23 @@
+# Dependências e builds
+node_modules/
+dist/
+.vite/
+
+# Segredos: nunca versionar
+.env
+.env.*
+!.env.example
+
+# Dados de clientes e pedidos (projeto de pagamentos)
+data/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
